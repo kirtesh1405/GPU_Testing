@@ -1,0 +1,4 @@
+2026-12-13 04:10:47,339 INFO mode=gpu_fp32 device=cuda cpu_threads=8 batch=512
+2026-12-13 04:10:50,555 INFO epoch 1 time=2.90s 20699 img/s test_acc=0.9840
+2026-12-13 04:10:52,757 INFO epoch 2 time=2.10s 28557 img/s test_acc=0.9903
+2026-12-13 04:10:52,757 INFO RESULT mode=gpu_fp32 total=5.0s steady_epoch=2.10s steady_img/s=28557 final_acc=0.9903

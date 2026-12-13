@@ -1,0 +1,33 @@
+2026-12-13 04:13:05,773 INFO epoch 1 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:06,451 INFO epoch 2 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:07,120 INFO epoch 3 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:07,783 INFO epoch 4 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:08,445 INFO epoch 5 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:09,131 INFO epoch 6 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:09,852 INFO epoch 7 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:10,581 INFO epoch 8 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:11,299 INFO epoch 9 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:12,013 INFO epoch 10 test_mse=0.11396 peak_vram=1906 MB
+2026-12-13 04:13:12,092 INFO Open outputs/reconstruction.png (top: original, bottom: rebuilt)
+2026-12-13 04:13:23,531 INFO epoch 1 test_mse=0.05351 peak_vram=1910 MB
+2026-12-13 04:13:24,231 INFO epoch 2 test_mse=0.01441 peak_vram=1910 MB
+2026-12-13 04:13:24,905 INFO epoch 3 test_mse=0.00917 peak_vram=1910 MB
+2026-12-13 04:13:25,580 INFO epoch 4 test_mse=0.00724 peak_vram=1910 MB
+2026-12-13 04:13:26,266 INFO epoch 5 test_mse=0.00640 peak_vram=1910 MB
+2026-12-13 04:13:26,940 INFO epoch 6 test_mse=0.00598 peak_vram=1910 MB
+2026-12-13 04:13:27,616 INFO epoch 7 test_mse=0.00564 peak_vram=1910 MB
+2026-12-13 04:13:28,298 INFO epoch 8 test_mse=0.00550 peak_vram=1910 MB
+2026-12-13 04:13:28,980 INFO epoch 9 test_mse=0.00517 peak_vram=1910 MB
+2026-12-13 04:13:29,658 INFO epoch 10 test_mse=0.00498 peak_vram=1910 MB
+2026-12-13 04:13:29,703 INFO Open outputs/reconstruction.png (top: original, bottom: rebuilt)
+2026-12-13 04:13:41,747 INFO epoch 1 test_mse=0.01958 peak_vram=1923 MB
+2026-12-13 04:13:42,449 INFO epoch 2 test_mse=0.00683 peak_vram=1923 MB
+2026-12-13 04:13:43,131 INFO epoch 3 test_mse=0.00476 peak_vram=1923 MB
+2026-12-13 04:13:43,819 INFO epoch 4 test_mse=0.00374 peak_vram=1923 MB
+2026-12-13 04:13:44,510 INFO epoch 5 test_mse=0.00324 peak_vram=1923 MB
+2026-12-13 04:13:45,195 INFO epoch 6 test_mse=0.00297 peak_vram=1923 MB
+2026-12-13 04:13:45,871 INFO epoch 7 test_mse=0.00269 peak_vram=1923 MB
+2026-12-13 04:13:46,562 INFO epoch 8 test_mse=0.00239 peak_vram=1923 MB
+2026-12-13 04:13:47,242 INFO epoch 9 test_mse=0.00226 peak_vram=1923 MB
+2026-12-13 04:13:47,918 INFO epoch 10 test_mse=0.00213 peak_vram=1923 MB
+2026-12-13 04:13:47,984 INFO Open outputs/reconstruction.png (top: original, bottom: rebuilt)

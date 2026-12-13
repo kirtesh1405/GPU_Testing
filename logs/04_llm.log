@@ -1,0 +1,40 @@
+2026-12-13 04:30:18,862 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-13 04:30:19,081 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:30:19,285 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:30:19,285 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-13 04:30:19,301 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22 "HTTP/1.1 200 OK"
+2026-12-13 04:30:19,540 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:30:19,542 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22 "HTTP/1.1 200 OK"
+2026-12-13 04:30:19,773 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:30:19,988 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:30:20,192 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:30:20,210 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22 "HTTP/1.1 200 OK"
+2026-12-13 04:30:20,457 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:30:20,466 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22 "HTTP/1.1 200 OK"
+2026-12-13 04:30:20,695 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:30:20,695 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22 "HTTP/1.1 200 OK"
+2026-12-13 04:30:22,288 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-13 04:30:22,504 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-13 04:30:22,715 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-13 04:30:23,391 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:30:23,601 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:30:26,599 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors "HTTP/1.1 200 OK"
+2026-12-13 04:30:26,851 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/xet-read-token/7ae557604adf67be50417f59c2c2f167def9a775 "HTTP/1.1 200 OK"
+2026-12-13 04:31:05,857 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:31:05,869 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fgeneration_config.json=&etag=%22dfc11073787daf1b0f9c0f1499487ab5f4c93738%22 "HTTP/1.1 200 OK"
+2026-12-13 04:31:07,643 INFO Loaded Qwen/Qwen2.5-0.5B-Instruct | 950 MB VRAM
+2026-12-13 04:31:34,603 INFO 78 tokens, 14.1 tok/s, peak VRAM 967 MB
+2026-12-13 04:32:00,571 INFO 101 tokens, 16.7 tok/s, peak VRAM 967 MB
+2026-12-13 04:32:39,408 INFO 200 tokens, 18.0 tok/s, peak VRAM 968 MB
+2026-12-13 04:32:46,638 INFO 30 tokens, 20.3 tok/s, peak VRAM 968 MB
+2026-12-13 04:35:05,216 INFO 47 tokens, 20.7 tok/s, peak VRAM 968 MB
+2026-12-13 04:54:10,656 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:54:10,885 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:54:11,096 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:54:11,724 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:54:11,931 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:54:16,341 INFO Loaded Qwen/Qwen2.5-0.5B-Instruct | 950 MB VRAM
+2026-12-13 04:55:01,463 INFO 200 tokens, 23.1 tok/s, peak VRAM 968 MB
+2026-12-13 04:55:03,399 INFO 51 tokens, 26.4 tok/s, peak VRAM 968 MB
+2026-12-13 04:55:07,633 INFO 110 tokens, 26.0 tok/s, peak VRAM 968 MB
+2026-12-13 04:58:23,346 INFO 138 tokens, 24.7 tok/s, peak VRAM 968 MB

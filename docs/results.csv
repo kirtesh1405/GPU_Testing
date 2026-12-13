@@ -1,0 +1,32 @@
+date,experiment,script,device_mode,setting,metric,value,unit,notes
+2026-12-13,stress,01_benchmark_stress.py,cpu,size=2048,tflops_fp32,0.27,TFLOPS,60 s run
+2026-12-13,stress,01_benchmark_stress.py,gpu_fp32,size=4096,tflops,7.21,TFLOPS,60 s run
+2026-12-13,stress,01_benchmark_stress.py,gpu_fp16,size=4096,tflops,15.36,TFLOPS,60 s run; util 100%; temp 50C; power 74W
+2026-12-13,stress,01_benchmark_stress.py,gpu_fp32,size=8192,tflops,7.69,TFLOPS,180 s run
+2026-12-13,stress,01_benchmark_stress.py,gpu_fp16,size=8192,tflops,15.25,TFLOPS,180 s run; util 99.5% avg; temp 51C; power 73.3W avg
+2026-12-13,stress_vram,scratchpad stress_vram.py,gpu_fp16,ballast about 2.5 GB,vram_used,3057,MiB,300 s run; util 99.9% avg; temp 51C; power 73.8W avg
+2026-12-13,cnn_batch,02_cnn_mnist.py,gpu_amp,batch=64,img_per_s,12500,img/s,epochs 2-5; peak vram 1096 MB; acc 0.9928
+2026-12-13,cnn_batch,02_cnn_mnist.py,gpu_amp,batch=512,img_per_s,40300,img/s,epochs 2-5; peak vram 1096 MB; acc 0.9903
+2026-12-13,cnn_batch,02_cnn_mnist.py,gpu_amp,batch=2048,img_per_s,43600,img/s,epochs 2-5; peak vram 1413 MB; acc 0.9891
+2026-12-13,cnn_cpu_vs_gpu,06_cpu_vs_gpu.py,cpu,batch=512 epochs=10,total_time,317.9,s,steady epoch about 31.0 s; acc 0.9888
+2026-12-13,cnn_cpu_vs_gpu,06_cpu_vs_gpu.py,gpu_fp32,batch=512 epochs=10,total_time,21.9,s,steady epoch 2.11 s; acc 0.9930
+2026-12-13,cnn_cpu_vs_gpu,06_cpu_vs_gpu.py,gpu_amp,batch=512 epochs=10,total_time,28.1,s,steady epoch 1.49 s; epoch 1 = 14.7 s; acc 0.9910
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,cpu,latent=2,test_mse,0.11396,mse,collapsed to all-zero output; 110.5 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,cpu,latent=32,test_mse,0.00512,mse,113.5 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,cpu,latent=128,test_mse,0.00214,mse,134.9 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_fp32,latent=2,test_mse,0.11396,mse,collapsed; 7.9 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_fp32,latent=32,test_mse,0.00510,mse,8.1 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_fp32,latent=128,test_mse,0.00212,mse,8.8 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_amp,latent=2,test_mse,0.11396,mse,collapsed; 12.1 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_amp,latent=32,test_mse,0.00530,mse,12.1 s total
+2026-12-13,autoencoder,07_autoencoder_cpu_vs_gpu.py,gpu_amp,latent=128,test_mse,0.00222,mse,12.3 s total
+2026-12-13,autoencoder,03_autoencoder_mnist.py,gpu_amp,latent=2,test_mse,0.11396,mse,original script; collapsed
+2026-12-13,autoencoder,03_autoencoder_mnist.py,gpu_amp,latent=32,test_mse,0.00498,mse,original script
+2026-12-13,autoencoder,03_autoencoder_mnist.py,gpu_amp,latent=128,test_mse,0.00213,mse,original script
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=200,val_loss,2.378,nats,smoke test; train 2.369; overwritten by later run
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=200,throughput,108311,tok/s,includes warm-up
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=3000,val_loss_best,1.525,nats,at step 2000; train 1.188
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=3000,val_loss_final,1.612,nats,train 1.023; val rising after step 2000 (overfitting)
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=3000,throughput,109700,tok/s,steady about 110k tok/s; batch 64 x 256 tokens
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=3000,peak_vram,1602,MB,10.8 M parameters
+2026-12-13,tiny_llm,05_train_tiny_llm.py,gpu_amp,steps=3000,total_time,449,s,about 7.5 min wall clock (log timestamps)
